@@ -1,0 +1,7 @@
+# Cesty k obrázkům našeho projektu Jagdpanther (uvnitř kontejneru)
+path: /workspace/jagdpanther/dataset
+train: images/train
+val: images/val
+# Počet tříd a jejich přesné pořadí z MakeSense.ai (ID 0, 1, 2, 3)
+nc: 4
+names: ['t34', 'is7', 'tiger1', 'tiger2']
