@@ -1,6 +1,6 @@
 import os, glob, random, shutil
-BASE = "/home/fiser/Obsidian/jagdpanther/dataset"
-# BASE = "/workspace/jagdpanther/dataset"
+#BASE = "/home/fiser/Obsidian/jagdpanther/dataset"
+BASE = "/workspace/jagdpanther/dataset"
 RAW_IMG = os.path.join(BASE, "raw")
 RAW_LBL = os.path.join(BASE, "raw_labels")
 images = sorted(glob.glob(os.path.join(RAW_IMG, "*.jpg")))
