@@ -1,12 +1,12 @@
 # Cesty k modelu a repozitari YOLOv5 (uvnitr kontejneru /workspace)
 YOLOV5_REPO = "/workspace/yolov5"
-WEIGHTS_PATH = "/workspace/jagdpanther/runs/tank_detector_clean/weights/best.pt" 
+WEIGHTS_PATH = "/workspace/jagdpanther/runs/tank_detector_final/weights/best.pt" 
 CAM_CAPTURE_W = 640
 CAM_CAPTURE_H = 480
 CAM_CROP_KEEP = 0.65        # Zachovame stredovych 65 % obrazu
 CAM_OUT_SIZE = (320, 240)
 # Detekce
-CONF_THRESHOLD = 0.55       # Minimalni jistota (55 % - odfiltruje falesne pozadi)
+CONF_THRESHOLD = 0.60      # Minimalni jistota (55 % - odfiltruje falesne pozadi)
 IMG_SIZE = 320              # Vstupni velikost pro YOLOv5n
 USE_FP16 = False            # Zmen na True pro vyssi FPS na GPU
 # Hlidkovani (PATROL) - bezpecne rychlosti pro ucebnu
